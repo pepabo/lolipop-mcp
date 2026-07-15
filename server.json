@@ -1,0 +1,33 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.pepabo/lolipop-mcp",
+  "title": "Lolipop MCP Server",
+  "description": "Official remote MCP server for Lolipop Rental Server by GMO Pepabo.",
+  "websiteUrl": "https://lolipop.jp/developers/rentalserver/mcp/",
+  "repository": {
+    "url": "https://github.com/pepabo/lolipop-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "icons": [
+    {
+      "src": "https://pepabo.com/assets/images/news/services/lolipop.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://lolipop.jp/api/v1/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Personal Access Token issued from the Lolipop user panel, sent as: Bearer lp_pat_...",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
